@@ -90,7 +90,7 @@ export default function RegistrationForm() {
         pincode: pinRef.current.value,
       };
 
-      fetch("http://127.0.0.1:5000/api/register", {
+      fetch("http://216.48.185.134:2207/api/register", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),

@@ -5,7 +5,7 @@ const FeatureSection = () => {
   const [data, setData] = useState(null);
 
   useEffect(() => {
-    fetch("http://127.0.0.1:5000/api/hero")
+    fetch("http://216.48.185.134:2207/api/hero")
       .then((res) => res.json())
       .then((info) => setData(info))
       .catch((err) => console.error("Error fetching data:", err));

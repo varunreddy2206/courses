@@ -92,7 +92,7 @@ export default function CourseRegistrationForm() {
       };
 
       try {
-        const res = await fetch("http://127.0.0.1:5000/api/course-register", {
+        const res = await fetch("http://216.48.185.134:2207/api/course-register", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(payload),
@@ -136,7 +136,7 @@ export default function CourseRegistrationForm() {
     }
 
     try {
-      const orderRes = await fetch("http://127.0.0.1:5000/api/create-order", {
+      const orderRes = await fetch("http://216.48.185.134:2207/api/create-order", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ amount }),
@@ -160,7 +160,7 @@ export default function CourseRegistrationForm() {
         theme: { color: "#FACC15" },
         handler: async (response) => {
           alert("✅ Payment Successful!");
-          await fetch("http://127.0.0.1:5000/api/payment", {
+          await fetch("http://216.48.185.134:2207/api/payment", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
