@@ -1,11 +1,12 @@
 'use client';
 import React, { useEffect, useState } from 'react';
+import { url } from '@/url';
 
 const FeatureSection = () => {
   const [data, setData] = useState(null);
 
   useEffect(() => {
-    fetch("http://216.48.185.134:2207/api/hero")
+    fetch(`${url}/api/hero`)
       .then((res) => res.json())
       .then((info) => setData(info))
       .catch((err) => console.error("Error fetching data:", err));

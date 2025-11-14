@@ -17,7 +17,7 @@ export default function CourseLearningSection() {
       title: "Artificial Intelligence & Machine Learning with Python",
       subtitle: "6 Months | Online / Offline | ₹35,000–₹45,000",
       desc: "Learn machine learning algorithms, data processing, and model deployment using Python for real-world AI solutions.",
-      image: "/images/ai-ml-course.jpg",
+      image: "/bg1.jpg",
       link: "/services",
     },
     {
@@ -25,7 +25,7 @@ export default function CourseLearningSection() {
       title: "Data Science & Analytics with Python",
       subtitle: "6 Months | Online / Offline | ₹35,000–₹50,000",
       desc: "Master data analytics, visualization, and predictive modeling techniques using Python, NumPy, and Pandas.",
-      image: "/images/data-science.jpg",
+      image: "/bg2.jpg",
       link: "/services",
     },
     {
@@ -33,7 +33,7 @@ export default function CourseLearningSection() {
       title: "Python for Development & Automation",
       subtitle: "4 Months | Online / Offline | ₹25,000–₹35,000",
       desc: "Gain hands-on experience in Python programming for software automation, scripting, and task optimization.",
-      image: "/images/python-dev.jpg",
+      image: "/bg3.png",
       link: "/services",
     },
     {
@@ -41,7 +41,7 @@ export default function CourseLearningSection() {
       title: "Full Stack Web Development (MERN / MEAN)",
       subtitle: "6 Months | Online / Offline | ₹35,000–₹50,000",
       desc: "Build dynamic web apps using MongoDB, Express, React/Angular, and Node.js from front-end to back-end.",
-      image: "/images/fullstack.jpg",
+      image: "/bg4.jpg",
       link: "/services",
     },
     {
@@ -49,7 +49,7 @@ export default function CourseLearningSection() {
       title: "Full Stack Java Development (Spring Boot + React / Angular)",
       subtitle: "6 Months | Online / Offline | ₹35,000–₹50,000",
       desc: "Develop scalable enterprise-level web applications using Java, Spring Boot, and modern JavaScript frameworks.",
-      image: "/images/java-dev.jpg",
+      image: "/java.jpg",
       link: "/services",
     },
     {
@@ -57,7 +57,7 @@ export default function CourseLearningSection() {
       title: "Full Stack Python Development (Django / Flask + React)",
       subtitle: "6 Months | Online / Offline | ₹35,000–₹50,000",
       desc: "Create full-stack Python-based web applications combining Django or Flask with modern front-end frameworks.",
-      image: "/images/python-fullstack.jpg",
+      image: "/m1.jpg",
       link: "/services",
     },
     {
@@ -65,7 +65,7 @@ export default function CourseLearningSection() {
       title: "Frontend Development (HTML, CSS, JavaScript, React)",
       subtitle: "3–4 Months | Online / Offline | ₹25,000–₹30,000",
       desc: "Learn to build beautiful, responsive, and interactive user interfaces using modern front-end technologies.",
-      image: "/images/frontend.jpg",
+      image: "/java.jpg",
       link: "/services",
     },
     {
@@ -73,7 +73,7 @@ export default function CourseLearningSection() {
       title: "Backend Development (Node.js, Express, MongoDB, MySQL)",
       subtitle: "3–4 Months | Online / Offline | ₹25,000–₹30,000",
       desc: "Understand server-side logic, APIs, and databases to develop powerful backend systems.",
-      image: "/images/backend.jpg",
+      image: "/bg4.jpg",
       link: "/services",
     },
     {
@@ -81,7 +81,7 @@ export default function CourseLearningSection() {
       title: "Flutter App Development",
       subtitle: "5 Months | Online / Offline | ₹30,000–₹45,000",
       desc: "Build cross-platform mobile apps with Flutter and Dart for Android and iOS devices.",
-      image: "/images/flutter.jpg",
+      image: "/bg3.png",
       link: "/services",
     },
     {
@@ -89,7 +89,7 @@ export default function CourseLearningSection() {
       title: "React Native App Development",
       subtitle: "5 Months | Online / Offline | ₹30,000–₹45,000",
       desc: "Create native mobile apps using React Native, combining JavaScript and native components.",
-      image: "/images/react-native.jpg",
+      image: "/java.jpg",
       link: "/services",
     },
     {
@@ -97,7 +97,7 @@ export default function CourseLearningSection() {
       title: "Swift App Development (iOS)",
       subtitle: "5 Months | Online / Offline | ₹35,000–₹50,000",
       desc: "Learn iOS app development using Swift and Xcode for Apple devices.",
-      image: "/images/swift.jpg",
+      image: "/bg3.png",
       link: "/services",
     },
     {
@@ -113,7 +113,7 @@ export default function CourseLearningSection() {
       title: "DevOps Engineer Program",
       subtitle: "6 Months | Online / Offline | ₹40,000–₹55,000",
       desc: "Master DevOps practices, CI/CD pipelines, automation tools, and infrastructure management.",
-      image: "/images/devops.jpg",
+      image: "/bg1.jpg",
       link: "/services",
     },
     {
@@ -121,7 +121,7 @@ export default function CourseLearningSection() {
       title: "Cloud Computing Fundamentals",
       subtitle: "3 Months | Online / Offline | ₹25,000–₹30,000",
       desc: "Get started with cloud platforms, virtualization, and cloud-based architecture.",
-      image: "/images/cloud.jpg",
+      image: "/bg1.jpg",
       link: "/services",
     },
     {
@@ -129,7 +129,7 @@ export default function CourseLearningSection() {
       title: "Docker, Kubernetes & CI/CD Tools",
       subtitle: "3–4 Months | Online / Offline | ₹30,000–₹35,000",
       desc: "Learn containerization, orchestration, and continuous integration workflows.",
-      image: "/images/docker.jpg",
+      image: "/bg1.jpg",
       link: "/services",
     },
     {
@@ -137,7 +137,7 @@ export default function CourseLearningSection() {
       title: "Manual & Automation Testing",
       subtitle: "4 Months | Online / Offline | ₹25,000–₹30,000",
       desc: "Understand the fundamentals of software testing, automation tools, and QA practices.",
-      image: "/images/testing.jpg",
+      image: "/bg1.jpg",
       link: "/services",
     },
     {
@@ -145,7 +145,7 @@ export default function CourseLearningSection() {
       title: "Selenium & API Testing (Advanced QA)",
       subtitle: "4 Months | Online / Offline | ₹30,000–₹35,000",
       desc: "Advance your testing skills with Selenium WebDriver, REST API testing, and frameworks.",
-      image: "/images/selenium.jpg",
+      image: "/bg1.jpg",
       link: "/services",
     },
     {
@@ -153,7 +153,7 @@ export default function CourseLearningSection() {
       title: "UI/UX Design Fundamentals (Figma & Adobe XD)",
       subtitle: "3 Months | Online / Offline | ₹20,000–₹25,000",
       desc: "Learn user experience design, prototyping, and interface design using Figma and Adobe XD.",
-      image: "/images/uiux.jpg",
+      image: "/bg1.jpg",
       link: "/services",
     },
     {
@@ -161,7 +161,7 @@ export default function CourseLearningSection() {
       title: "Graphic Design (Photoshop, Illustrator, Canva Pro)",
       subtitle: "3 Months | Online / Offline | ₹15,000–₹20,000",
       desc: "Develop graphic design skills and create professional visual content using top design tools.",
-      image: "/images/graphic.jpg",
+      image: "/bg1.jpg",
       link: "/services",
     },
     {
@@ -169,7 +169,7 @@ export default function CourseLearningSection() {
       title: "Real-Time Project Internship (Web/App/AI)",
       subtitle: "1–2 Months | Offline / Hybrid | ₹10,000–₹15,000",
       desc: "Work on real industry projects with mentorship to gain hands-on experience.",
-      image: "/images/internship.jpg",
+      image: "/bg1.jpg",
       link: "/services",
     },
     {
@@ -177,7 +177,7 @@ export default function CourseLearningSection() {
       title: "Corporate Upskilling (Custom Modules)",
       subtitle: "Flexible | Corporate Mode | As per Requirement",
       desc: "Tailored corporate training programs designed to enhance workforce technical capabilities.",
-      image: "/images/corporate.jpg",
+      image: "/bg1.jpg",
       link: "/services",
     },
   ];

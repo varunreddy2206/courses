@@ -1,4 +1,4 @@
-import SkillHero from '@/components/Skill/Skill'; 
+// import SkillHero from '@/components/Skill/Skill'; 
 import HeroSection from '@/components/Herosection/Herosection';  
 import React from 'react';
 import AiHeroSection from '@/components/Skill/AiHeroSection';
@@ -7,8 +7,8 @@ import CourseLearningSection from '@/components/Skill/CourseLearningSection';
 import AIDangerQuoteSection from '@/components/Skill/AIDangerQuoteSection';
 import CourseForYouSection from '@/components/Skill/CourseForYouSection';
 import TestimonialsSection from '@/components/Skill/TestimonialsSection';
-import InstructorBioSection from '@/components/Skill/InstructorBioSection';
-import MentorShowcaseSection from '@/components/Skill/MentorShowcaseSection';
+// import InstructorBioSection from '@/components/Skill/InstructorBioSection';
+// import MentorShowcaseSection from '@/components/Skill/MentorShowcaseSection';
 import InvestCareer from '@/components/Skill/InvestCareer';
 import EnrollmentSection from '@/components/Skill/EnrollmentSection';
 import FaqAnswersSection from '@/components/Skill/FaqAnswersSection';

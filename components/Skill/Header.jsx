@@ -33,7 +33,7 @@ export default function Header() {
       transition={{ duration: 0.8, ease: "easeOut" }}
       className="fixed top-0 left-0 w-full z-50 bg-transparent"
     >
-      <nav className="w-full bg-gradient-to-r from-[#141B4D] to-[#1F2A6B] sm:px-12 rounded-full flex justify-between items-center shadow-lg backdrop-blur-md border border-white/10 max-w-7xl mx-auto px-6 md:px-12 py-4">
+      <nav className="w-full bg-[#0056d2] sm:px-12 rounded-full flex justify-between items-center shadow-lg backdrop-blur-md border border-white/10 max-w-7xl mx-auto px-6 md:px-12 py-4">
         {/* Logo */}
         <div className="text-white font-bold text-2xl flex items-center gap-2">
           <div className="w-8 h-1 bg-yellow-500 rounded"></div>

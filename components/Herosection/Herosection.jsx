@@ -13,7 +13,7 @@ export default function HeroSection() {
   ];
 
   return (
-    <section className="relative w-full min-h-screen text-white flex flex-col lg:flex-row items-center justify-center py-16 px-6 lg:py-24 lg:px-16 overflow-hidden">
+    <section className="relative w-full min-h-screen text-black flex flex-col lg:flex-row items-center justify-center py-16 px-6 lg:py-24 lg:px-16 overflow-hidden">
       {/* ✅ Background Layer */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -24,7 +24,7 @@ export default function HeroSection() {
           quality={100}
           priority
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-black/90 via-black/70 to-[#0a1447]/90 z-10"></div>
+        <div className="absolute inset-0 bg-[#ffff]/90 z-10"></div>
       </div>
 
       {/* ✅ Left Section */}
@@ -68,7 +68,7 @@ export default function HeroSection() {
           transition={{ duration: 0.6, delay: 0.5 }}
           className="inline-flex items-center mb-8 gap-3"
         >
-          <span className="bg-white text-[#f7b731] font-bold px-5 py-2 rounded-lg text-lg shadow-md">
+          <span className="bg-[#0056d2] text-[#f7b731] font-bold px-5 py-2 rounded-lg text-lg shadow-md">
             UI Kit
           </span>
         </motion.div>
@@ -93,7 +93,7 @@ export default function HeroSection() {
                 boxShadow: "0 0 20px rgba(247, 183, 49, 0.7)",
               }}
               whileTap={{ scale: 0.97 }}
-              className="bg-white/10 text-white font-medium px-4 py-2 rounded-md text-sm sm:text-base backdrop-blur-sm border border-white/10 cursor-pointer transition-all duration-300"
+              className="bg-white/10 text-black font-medium px-4 py-2 rounded-md text-sm sm:text-base backdrop-blur-sm border border-white/10 cursor-pointer transition-all duration-300"
             >
               {item}
             </motion.span>

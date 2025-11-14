@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { useState, useMemo, useEffect } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import { url } from "@/url";
 
 export default function CourseRegistrationForm() {
   const router = useRouter();
@@ -92,7 +93,7 @@ export default function CourseRegistrationForm() {
       };
 
       try {
-        const res = await fetch("http://216.48.185.134:2207/api/course-register", {
+        const res = await fetch(`${url}/api/course-register`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(payload),
@@ -136,7 +137,7 @@ export default function CourseRegistrationForm() {
     }
 
     try {
-      const orderRes = await fetch("http://216.48.185.134:2207/api/create-order", {
+      const orderRes = await fetch(`${url}/api/create-order`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ amount }),
@@ -160,7 +161,7 @@ export default function CourseRegistrationForm() {
         theme: { color: "#FACC15" },
         handler: async (response) => {
           alert("✅ Payment Successful!");
-          await fetch("http://216.48.185.134:2207/api/payment", {
+          await fetch(`${url}/api/payment`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({

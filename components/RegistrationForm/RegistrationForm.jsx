@@ -5,6 +5,7 @@ import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import ThanksCard from "../ThanksCard/ThanksCard";
+import { url } from "@/url";
 
 export default function RegistrationForm() {
   const router = useRouter();
@@ -90,7 +91,7 @@ export default function RegistrationForm() {
         pincode: pinRef.current.value,
       };
 
-      fetch("http://216.48.185.134:2207/api/register", {
+      fetch(`${url}/api/register`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
